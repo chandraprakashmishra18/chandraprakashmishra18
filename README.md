@@ -30,12 +30,68 @@
 <!-- ======================= ABOUT ======================= -->
 ## 🧠 About Me
 
-* 🎓 BTech CSE student, working as a **Frontend and Backend Developer**
-* 🔭 Building scalable **React** & **Full-Stack** applications
-* 🌱 Deep diving into **DSA**, **System Design**, and performance optimization
-* ⚡ Focused on **clean architecture**, **UI/UX**, and **production-ready code**
-* 🧩 Interested in real-time systems, dashboards, and developer tooling
-* 📫 Reach me at **prashantmishra44140@gmail.com** <!-- TODO: replace with your email -->
+# Hi, I'm Chandra Prakash Mishra 👋
+
+**B.Tech Computer Science Student | Full-Stack Web Developer | Open-Source Enthusiast**
+
+I enjoy building practical software, exploring new technologies, and solving real-world engineering problems.
+
+Currently, I'm strengthening my development skills and preparing to contribute to established open-source projects through **Google Summer of Code 2027**.
+
+### About Me
+
+- 🎓 B.Tech CSE student, graduating in 2029.
+- 💻 Interested in full-stack development and software engineering.
+- 🌱 Exploring open-source development, system design and scalable applications.
+- 🎯 Focused on writing maintainable code and learning through real-world contributions.
+
+### Technical Skills
+
+**Languages:** JavaScript, Java, Python
+
+**Frontend:** React.js, Vite, HTML, CSS
+
+**Backend:** Node.js, Express.js, REST APIs, JWT Authentication
+
+**Database:** MongoDB, PostgreSQL
+
+**Tools:** Git, GitHub, VS Code, Docker
+
+### Projects
+
+**1. Sevana — Animal Rescue & Community Support Platform**
+
+A community-driven platform designed to simplify animal rescue and welfare through animal reporting, rescue coordination, nearby vet discovery, lost-and-found listings, and emergency community alerts. It also includes community participation, camps, and a demo donations module.
+
+**Technologies:** React, Vite, Node.js, Express.js, PostgreSQL, Docker, JWT.
+
+**2. Saarthi — Travel Technology Platform**
+
+An integrated travel platform focused on destination discovery, trip planning and travel experiences.
+
+**Technologies:** React, Node.js, Express.js, MongoDB.
+
+**3. SulfiTrack — Industrial Safety Monitoring**
+
+A passive H₂S exposure dosimeter and digital safety monitoring platform designed to support workplace exposure monitoring.
+
+**4. Air Defense System**
+
+A project focused on air-defense concepts, detection and system-level engineering.
+
+### Current Focus
+
+- Preparing for Google Summer of Code 2027.
+- Exploring Sugar Labs, Oppia Foundation, OpenWISP and OSGeo.
+- Improving problem-solving and software engineering fundamentals.
+- Learning how production-grade open-source projects are designed and maintained.
+
+### Let's Connect
+
+- 📧 **Email:** [chandraprakashmishra18dev@gmail.com](mailto:chandraprakashmishra18dev@gmail.com)
+- 📧 **Alternative Email:** [prashantmishra44140@gmail.com](mailto:prashantmishra44140@gmail.com)
+- 💼 **LinkedIn:** [Chandra Prakash Mishra](https://www.linkedin.com/in/chandra-prakash-mishra-18cp/)
+- 🐙 **GitHub:** [@chandraprakashmishra18](https://github.com/chandraprakashmishra18)
 
 <br/>
 
